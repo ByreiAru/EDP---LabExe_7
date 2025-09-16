@@ -2,7 +2,8 @@
     Dim dataBase(,) As String = {
             {"Ascend", "12345678"},
             {"Ash", "AshLagingAbsent"},
-            {"Lester", "123456789"}
+            {"Lester", "123456789"},
+            {"Kirby", "12345"}
     }
 
     Private Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnLogin.Click
